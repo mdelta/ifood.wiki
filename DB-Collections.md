@@ -10,7 +10,7 @@ The orders are saved in `ifood.orders` collection.
   },
   "owner_id": "<string>",
   "restaurant_id": "<string>",
-  "location": "<int>",
+  "location": "<string>",
   "date": "<timestamp>",
   "text": "<string>",
   "quantity": "<int>",
