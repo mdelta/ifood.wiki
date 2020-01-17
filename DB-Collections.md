@@ -1,10 +1,27 @@
 # MongoDB Collections
 
 # Orders
-todo
+The orders are saved in `ifood.orders` collection.
+
+```json
+{
+  "_id": {
+    "$oid": "<mongodb_id>"
+  },
+  "owner_id": "<string>",
+  "restaurant_id": "<string>",
+  "location": "<int>",
+  "date": "<timestamp>",
+  "text": "<string>",
+  "quantity": "<int>",
+  "size": "<string>",
+  "notes": "<string>"
+}
+```
 
 # Restaurants
-todo 
+Restaurants are saved in the `ifood.restaurants` collection.
+
 ```json
 {
   "_id": {
@@ -25,6 +42,7 @@ todo
     "company": "<boolean>",
     "restaurant": "<boolean>"
   }
+  "menu": "<string>"
 }
 ```
 
