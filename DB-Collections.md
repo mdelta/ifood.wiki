@@ -41,7 +41,7 @@ Restaurants are saved in the `ifood.restaurants` collection.
   "delivery": {
     "company": "<boolean>",
     "restaurant": "<boolean>"
-  }
+  },
   "menu": "<string>"
 }
 ```
